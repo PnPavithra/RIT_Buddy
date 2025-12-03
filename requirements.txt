@@ -1,0 +1,15 @@
+mcp[cli]
+langchain
+langchain-community
+langchain-text-splitters
+langchain-core
+langchain-ollama
+streamlit
+python-dotenv
+pdfplumber
+sentence-transformers
+faiss-cpu
+pymupdf
+pytesseract
+pillow
+pymupdf
