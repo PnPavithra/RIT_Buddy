@@ -35,31 +35,31 @@ st.sidebar.write("---")
 
 
 # Upload PDF
-st.subheader("1️⃣ Upload a PDF")
+# st.subheader("1️⃣ Upload a PDF")
 
-uploaded_file = st.file_uploader("Drop your PDF here", type=["pdf"])
+# uploaded_file = st.file_uploader("Drop your PDF here", type=["pdf"])
 
-if uploaded_file:
-    if st.button("📥 Upload & Index PDF"):
-        pdf_bytes = uploaded_file.read()
-        encoded = base64.b64encode(pdf_bytes).decode()
+# if uploaded_file:
+#     if st.button("📥 Upload & Index PDF"):
+#         pdf_bytes = uploaded_file.read()
+#         encoded = base64.b64encode(pdf_bytes).decode()
 
-        with st.spinner("Indexing PDF..."):
-            msg = call_tool(
-                "upload_pdf",
-                {
-                    "file_name": uploaded_file.name,
-                    "file_bytes_base64": encoded,
-                    "reset_store": False,   # 🔥 KEEP OLD PDFs, ADD NEW PDFs
-                },
-            )
-        st.success(msg)
+#         with st.spinner("Indexing PDF..."):
+#             msg = call_tool(
+#                 "upload_pdf",
+#                 {
+#                     "file_name": uploaded_file.name,
+#                     "file_bytes_base64": encoded,
+#                     "reset_store": False,   # 🔥 KEEP OLD PDFs, ADD NEW PDFs
+#                 },
+#             )
+#         st.success(msg)
 
 
-st.write("---")
+# st.write("---")
 
 # Chat
-st.subheader("2️⃣ Ask a question")
+st.subheader("Ask a question")
 
 if "history" not in st.session_state:
     st.session_state.history = []
